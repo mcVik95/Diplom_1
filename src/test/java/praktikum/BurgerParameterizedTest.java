@@ -34,7 +34,7 @@ public class BurgerParameterizedTest {
     }
 
     @Test
-    public void getPrice_calculatesCorrectly() {
+    public void getPriceCalculatesCorrectly() {
         Bun bun = mock(Bun.class);
         Ingredient ingredient = mock(Ingredient.class);
 
